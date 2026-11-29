@@ -76,7 +76,7 @@ fun Dashboard(onPick: (String) -> Unit) {
                 SectionTitle("ПОГОДА · АЛМАТЫ")
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text(
-                        if (weather?.temp != null) "${weather!!.temp.toInt()}°" else "—°",
+                        weather?.temp?.toInt()?.let { "$it°" } ?: "—°",
                         color = Mint, fontSize = 38.sp, fontWeight = FontWeight.Bold
                     )
                     Column {

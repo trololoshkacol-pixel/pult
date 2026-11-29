@@ -58,7 +58,7 @@ fun WeatherScreen(onBack: () -> Unit) {
                 Column(Modifier.padding(16.dp)) {
                     SectionTitle("АЛМАТЫ · СЕЙЧАС")
                     Text(
-                        if (info?.temp != null) "${info!!.temp.toInt()}°" else "—°",
+                        info?.temp?.toInt()?.let { "$it°" } ?: "—°",
                         color = Mint, fontSize = 56.sp
                     )
                     InfoRow("Состояние", info?.description ?: "—")
