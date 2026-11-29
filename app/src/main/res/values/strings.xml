@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ПУЛЬТ</string>
+    <string name="tile_flash">Фонарик</string>
+    <string name="tile_tools">Инструменты</string>
+    <string name="widget_name">Пульт</string>
+    <string name="widget_description">Время, погода, батарея и быстрые действия</string>
+</resources>
